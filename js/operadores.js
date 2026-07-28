@@ -1,23 +1,18 @@
-
 // =========================
-// Salva o operador escolhido
+// Escolhe o operador
 // =========================
 function escolherOperador(operadorSelecionado) {
 
-    // Se clicar em outro operador antes de digitar o segundo número,
-    // apenas troca o operador.
-    if (operador && aguardandoSegundoNumero) {
-        operador = operadorSelecionado;
-        historico.textContent = `${primeiroNumero} ${operador}`;
-        return;
+    if (display.value === "Erro") return;
+
+    // Se já existe uma operação pendente, calcula antes
+    if (operador !== "" && !aguardandoSegundoNumero) {
+        calcular();
     }
 
     primeiroNumero = display.value;
     operador = operadorSelecionado;
     aguardandoSegundoNumero = true;
-
-    // Mostra o primeiro número e o operador
-    historico.textContent = `${primeiroNumero} ${operador}`;
 
 }
 
@@ -68,11 +63,19 @@ function calcular() {
 
     }
 
-    // Exibe a operação completa
-    historico.textContent = `${primeiroNumero} ${operador} ${segundoNumero} =`;
+    // Cria o texto do histórico
+    const textoHistorico = `${primeiroNumero} ${operador} ${segundoNumero} = ${resultado}`;
 
     // Exibe o resultado
     display.value = resultado;
+    
+    // Salva o último resultado
+    salvarUltimoResultado(resultado);
+
+    // Atualiza e salva o histórico
+    atualizarHistorico(textoHistorico);
+    // Salva sessão
+    salvarSessao(textoHistorico);
 
     // Permite continuar calculando
     primeiroNumero = resultado;

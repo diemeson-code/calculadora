@@ -9,12 +9,23 @@
 </head>
 <body>
 
-    <div class="calculadora">
-    <div id="historico"></div>
+<div class="calculadora">
 
+    <!-- Histórico -->
+    <div class="historico-container">
+        <h2>Histórico</h2>
+
+        <div id="historico"></div>
+
+        <button id="limparHistorico">
+            Limpar Histórico
+        </button>
+    </div>
+
+    <!-- Display -->
     <input type="text" id="display" value="0" readonly>
 
-          <!-- Primeira linha -->
+    <!-- Primeira linha -->
     <button class="operador">C</button>
     <button class="operador">CE</button>
     <button class="operador">←</button>
@@ -48,17 +59,17 @@
     <button class="numero zero">0</button>
     <button class="numero">.</button>
     <button class="igual">=</button>
-        
 
-    </div>
+</div>
 
-    <script src="js/variaveis.js"></script>
-    <script src="js/display.js"></script>
-    <script src="js/historico.js">c</script>
-    <script src="js/operadores.js"></script>
-    <script src="js/especiais.js"></script>
-    <script src="js/eventos.js"></script>
-    <script src="js/teclado.js"></script>
-    
+<script src="js/variaveis.js"></script>
+<script src="js/display.js"></script>
+<script src="js/historico.js"></script>
+<script src="js/operadores.js"></script>
+<script src="js/especiais.js"></script>
+<script src="js/sessao.js"></script>
+<script src="js/eventos.js"></script>
+<script src="js/teclado.js"></script>
+
 </body>
 </html>

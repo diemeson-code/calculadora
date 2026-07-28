@@ -70,3 +70,19 @@ igual.addEventListener("click", () => {
     calcular();
 
 });
+
+// =========================
+// Botão Limpar Histórico
+// =========================
+document.getElementById("limparHistorico").addEventListener("click", () => {
+
+    limparHistorico();
+
+});
+
+// =========================
+// Carrega o histórico ao abrir a página
+// =========================
+carregarHistorico();
+carregarSessao();
+carregarUltimoResultado();

@@ -1,10 +1,6 @@
 // =========================
 // Adiciona números ao display
 // =========================
-
-// =========================
-// Adiciona números ao display
-// =========================
 function adicionarNumero(numero) {
 
     // Impede dois pontos decimais
@@ -26,11 +22,6 @@ function adicionarNumero(numero) {
 
         display.value += numero;
 
-    }
-
-    // Atualiza o histórico somente se houver um operador
-    if (operador !== "") {
-        atualizarHistorico();
     }
 
 }
@@ -60,3 +51,4 @@ function apagar() {
     }
 
 }
+
