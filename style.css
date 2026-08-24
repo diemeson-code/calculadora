@@ -42,7 +42,7 @@ body {
     justify-content: flex-end;
     align-items: flex-end;
 
-    padding: 0 8px 20px;
+    padding: 0 8px 60px;
 
     border-bottom: 1px solid #d8d8d8;
 
@@ -84,8 +84,9 @@ body {
     align-items: center;
 
     padding: 0;
-
     box-shadow: none;
+
+    
 
 
 
@@ -177,5 +178,25 @@ body {
     .calculator {
         width: 100%;
         max-width: 312px;
+    }
+}
+
+
+.cursor{
+    width: 2px;
+    height: 42px;
+    background: #10c900;
+    margin-left: 4px;
+    animation: piscar 1s infinite;
+
+}
+
+@keyframes piscar{
+    0%, 50% {
+        opacity: 1;
+    }
+
+    51%,100% {
+        opacity: 0;
     }
 }
