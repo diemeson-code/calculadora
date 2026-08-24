@@ -141,3 +141,67 @@ function parenteses() {
     // de parênteses posteriormente.
 
 }
+
+// CONTROLE PELO TECLADO
+
+document.addEventListener("keydown", function (event) {
+
+    const tecla = event.key;
+
+    // Números
+    if (tecla >= "0" && tecla <= "9") {
+        adicionarNumero(tecla);
+        return;
+    }
+
+    // Vírgula ou ponto
+    if (tecla === "." || tecla === ",") {
+        adicionarNumero(".");
+        return;
+    }
+
+    // Operadores
+    if (tecla === "+") {
+        escolherOperador("+");
+        return;
+    }
+
+    if (tecla === "-") {
+        escolherOperador("-");
+        return;
+    }
+
+    if (tecla === "*") {
+        escolherOperador("*");
+        return;
+    }
+
+    if (tecla === "/") {
+        escolherOperador("/");
+        return;
+    }
+
+    // Porcentagem
+    if (tecla === "%") {
+        porcentagem();
+        return;
+    }
+
+    // Enter ou =
+    if (tecla === "Enter" || tecla === "=") {
+        calcular();
+        return;
+    }
+
+    // Backspace
+    if (tecla === "Backspace") {
+        apagar();
+        return;
+    }
+
+    // Escape
+    if (tecla === "Escape") {
+        limpar();
+        return;
+    }
+});
