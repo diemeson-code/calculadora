@@ -7,69 +7,54 @@
     <title>Calculadora</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="calculadora">
+    <div class="calculator">
 
-    <!-- Histórico -->
-    <div class="historico-container">
-        <h2>Histórico</h2>
+        <!-- Display -->
+        <div class="display">
+            <span id="display">0</span>
+        </div>
 
-        <div id="historico"></div>
-
-        <button id="limparHistorico">
-            Limpar Histórico
+        <!-- Botão apagar -->
+        <button class="delete" onclick="apagar()" aria-label="Apagar">
+            ⌫
         </button>
+
+        <!-- Teclado -->
+        <div class="buttons">
+
+            <button class="function" onclick="limpar()">C</button>
+            <button class="function" onclick="parenteses()">()</button>
+            <button class="function" onclick="porcentagem()">%</button>
+            <button class="operator" onclick="escolherOperador('/')">÷</button>
+
+            <button onclick="adicionarNumero('7')">7</button>
+            <button onclick="adicionarNumero('8')">8</button>
+            <button onclick="adicionarNumero('9')">9</button>
+            <button class="operator" onclick="escolherOperador('*')">×</button>
+
+            <button onclick="adicionarNumero('4')">4</button>
+            <button onclick="adicionarNumero('5')">5</button>
+            <button onclick="adicionarNumero('6')">6</button>
+            <button class="operator" onclick="escolherOperador('-')">−</button>
+
+            <button onclick="adicionarNumero('1')">1</button>
+            <button onclick="adicionarNumero('2')">2</button>
+            <button onclick="adicionarNumero('3')">3</button>
+            <button class="operator" onclick="escolherOperador('+')">+</button>
+
+            <button class="function" onclick="inverter()">+/−</button>
+            <button onclick="adicionarNumero('0')">0</button>
+            <button onclick="adicionarNumero('.')">,</button>
+            <button class="equal" onclick="calcular()">=</button>
+
+        </div>
+
     </div>
 
-    <!-- Display -->
-    <input type="text" id="display" value="0" readonly>
-
-    <!-- Primeira linha -->
-    <button class="operador">C</button>
-    <button class="operador">CE</button>
-    <button class="operador">⌫</button>
-    <button class="operador">%</button>
-
-    <!-- Segunda linha -->
-    <button class="especial">√</button>
-    <button class="especial">x²</button>
-    <button class="especial">±</button>
-    <button class="operador">/</button>
-
-    <!-- Terceira linha -->
-    <button class="numero">7</button>
-    <button class="numero">8</button>
-    <button class="numero">9</button>
-    <button class="operador">*</button>
-
-    <!-- Quarta linha -->
-    <button class="numero">4</button>
-    <button class="numero">5</button>
-    <button class="numero">6</button>
-    <button class="operador">-</button>
-
-    <!-- Quinta linha -->
-    <button class="numero">1</button>
-    <button class="numero">2</button>
-    <button class="numero">3</button>
-    <button class="operador">+</button>
-
-    <!-- Sexta linha -->
-    <button class="numero zero">0</button>
-    <button class="numero">.</button>
-    <button class="igual">=</button>
-
-</div>
-
-<script src="js/variaveis.js"></script>
-<script src="js/display.js"></script>
-<script src="js/historico.js"></script>
-<script src="js/operadores.js"></script>
-<script src="js/especiais.js"></script>
-<script src="js/sessao.js"></script>
-<script src="js/eventos.js"></script>
-<script src="js/teclado.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
