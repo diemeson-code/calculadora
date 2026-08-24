@@ -4,6 +4,30 @@ Uma calculadora web desenvolvida com **HTML5, CSS3 e JavaScript puro**, criada p
 
 O projeto possui uma interface moderna e responsiva, com operações matemáticas básicas, interação por mouse e teclado, atualização dinâmica do display e tratamento de situações como divisão por zero.
 
+
+
+## 📝 Documentação do Projeto
+
+### ❓ Qual era o problema?
+
+O objetivo era desenvolver uma calculadora web funcional para praticar conceitos fundamentais de **HTML, CSS e JavaScript**, criando uma aplicação que permitisse realizar operações matemáticas de forma simples e intuitiva.
+
+### 🛠️ O que foi feito?
+
+Foi desenvolvida uma calculadora com operações básicas, porcentagem, números decimais, suporte ao teclado, atualização dinâmica do display, interface responsiva e tratamento de divisão por zero.
+
+### ⚠️ Principais dificuldades
+
+As principais dificuldades foram organizar a lógica das operações, controlar os valores da calculadora durante cada etapa do cálculo e implementar o suporte ao teclado sem comprometer o funcionamento dos botões da interface.
+
+### 🧠 Raciocínio da solução
+
+A lógica foi organizada utilizando variáveis para controlar o número atual, o número anterior e o operador escolhido. A aplicação utiliza **JavaScript para manipular o DOM e controlar os eventos**, enquanto HTML e CSS ficam responsáveis pela estrutura e pela interface.
+
+### ✅ Resultado final
+
+O resultado foi uma calculadora web funcional, responsiva e com uma interface moderna, permitindo interação tanto pelos botões quanto pelo teclado. O projeto também serviu para reforçar conhecimentos de **JavaScript, manipulação do DOM, eventos, responsividade e Git/GitHub**.
+
 ---
 
 ## 📋 Funcionalidades
@@ -24,6 +48,8 @@ O projeto possui uma interface moderna e responsiva, com operações matemática
 * ⚠️ Tratamento de divisão por zero
 * 📱 Interface adaptada para diferentes tamanhos de tela
 * 🖱️ Controle completo pelos botões da interface
+
+
 
 ---
 
